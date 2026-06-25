@@ -1,0 +1,23 @@
+action { font-size: larger; font-family: "Courier New", Courier, Monaco, monospace; font-weight: bold; }
+.filename { color: maroon; font-family: "Courier New", Courier, Monaco, monospace; font-weight: bold; }
+indent-para {text-align: justify; margin-bottom: 6.0pt;}
+.red-bold {
+	font-weight: bold;
+	color: red;
+}
+.new-text {
+	font-weight: bold;
+	color: #008000;
+	text-decoration: underline;
+}
+.delete-text {
+	font-weight: bold;
+	color:#F00;
+	text-decoration:line-through;
+}
+.level1 {
+	list-style-type: decimal;
+}
+.level2 {
+	list-style-type: upper-alpha;
+}
